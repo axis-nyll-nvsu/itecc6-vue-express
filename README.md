@@ -10,8 +10,6 @@ The system demonstrates modern web application architecture using:
 - **Express.js** for the backend REST API server
 - **Supabase** as the cloud database backend
 
----
-
 ## Project Objectives
 
 This project aims to:
@@ -56,7 +54,7 @@ Supabase PostgreSQL Database
 
 ## Instructions
 
-In the `server/` folder rename `.env.example` to `.env`, then update these details:
+In the `server/` folder, rename `.env.example` to `.env` then update these details:
 
 ```text
 SUPABASE_URL=
