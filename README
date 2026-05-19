@@ -53,3 +53,12 @@ Express Server (Backend API)
         ▼
 Supabase PostgreSQL Database
 ```
+
+## Instructions
+
+In the `server/` folder rename `.env.example` to `.env`, then update these details:
+
+```text
+SUPABASE_URL=
+SUPABASE_SERVICE_KEY=
+```
